@@ -1,0 +1,40 @@
+GET login 200  
+POST api/login 200 success 
+GET dashboard 200  
+GET dashboard 200  
+GET classrooms 200  
+GET setworks 200  
+GET support-tickets 200  
+GET api/setworks 200 success 
+GET api/support-tickets 200 success 
+GET classroom/add 200  
+GET setwork/add 500  Attempt to read property "body" on null
+GET support-ticket/add 200  
+POST api/classroom 403  User does not have the right permissions.
+GET classrooms 200  
+Assigned card True
+GET teacher/classroom/1 200  
+Roster progress 10% True
+GET classroom/1/edit 200  
+PUT api/classroom 403  User does not have the right permissions.
+DELETE api/classroom/1 403  User does not have the right permissions.
+GET setwork/add?course_id=1&classroom_id=1 200  
+POST api/setwork 500  SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: setwork.teacher_id
+Saved setwork rows 0
+Inserted separate read-only workflow fixture
+Saved assignments 0
+GET setwork/1 200  
+GET api/setworks?search=CertainlyNoSuchHomework 200 success 
+Nonmatching setwork search includes saved work True
+GET api/setworks 200 success 
+Overdue count for one overdue fixture 0
+Available ticket categories 0
+POST api/support-ticket 422  The category id field is required.
+POST api/support-ticket 500  Attempt to read property "id" on null
+POST api/support-ticket 200 success 
+GET ticket/2026-000001 200  
+POST api/support-ticket/message 200 success 
+GET api/support-tickets 200 success 
+Ticket listed True
+Saved replies 1
+GET dashboard 500  Attempt to assign property "date" on null

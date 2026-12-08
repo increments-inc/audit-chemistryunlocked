@@ -1,0 +1,60 @@
+GET login 200  
+POST api/login 200 success 
+GET dashboard 200  
+GET dashboard 200  
+GET school/1/edit 200  
+GET users/school_admin 200  
+GET front/courses 200  
+GET classrooms 200  
+GET students 200  
+GET support-tickets 200  
+PUT api/school 200 success 
+GET school/1/edit 200  
+School edit persists in form True
+PUT api/school 200 success 
+School count persisted -1
+GET api/users?type=school_admin 200 success 
+School admin roster contains own account True
+GET users/teacher 200  
+GET user/add?type=teacher 200  
+POST api/user 500  SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: users.name
+GET user/3/edit?type=teacher 200  
+PUT api/user 200 success 
+GET api/users?type=teacher&search=RosterNameQA 200 success 
+Updated teacher returned by search True
+GET classroom/add 200  
+POST api/classroom 200 success 
+GET classrooms 200  
+Classroom card appears True
+GET teacher/classroom/1 200  
+GET classroom/1/edit 200  
+PUT api/classroom 200 success 
+GET classrooms 200  
+Edited classroom appears True
+GET api/classrooms 403  User does not have the right permissions.
+GET student/add 200  
+GET student/4/edit 200  
+GET student/4/view 500  SQLSTATE[HY000]: General error: 1 no such table: payments
+POST api/student 500  SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: users.name
+PUT api/student 500  SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: users.password
+GET api/students?search=NoMatchSchoolQA9865 200 success 
+Unmatched student search includes both fixtures True
+GET front/course/1 200  
+GET front/course/1/topic/1 200  
+GET front/courses 200  
+Course progress 0 Best False Latest False
+GET front/courses 200  
+Course progress 50 Best True Latest True
+GET support-ticket/add 200  
+Support categories 0
+POST api/support-ticket 422  The category id field is required.
+POST api/support-ticket 500  Attempt to read property "id" on null
+POST api/support-ticket 200 success 
+GET ticket/2026-000001 200  
+POST api/support-ticket/message 200 success 
+Ticket reply saved 1
+GET api/support-tickets?search=portal 200 success 
+Ticket appears in listing True
+DELETE api/classroom/1 200 success 
+Active fixture students retaining deleted classroom 2
+GET dashboard 500  Attempt to assign property "date" on null
