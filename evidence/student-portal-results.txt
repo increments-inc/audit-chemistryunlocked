@@ -1,0 +1,62 @@
+GET login 200  
+POST api/login 200 success 
+GET dashboard 200  
+GET dashboard 200  
+Authenticated layout dashboard True
+GET front/courses 200  
+Authenticated layout front/courses True
+GET profile 200  
+Authenticated layout profile True
+GET api/progress 200  
+Authenticated layout api/progress True
+GET front/work 200  
+Authenticated layout front/work True
+GET support-tickets 200  
+Authenticated layout support-tickets True
+GET dashboard 200  
+Dashboard stats ['0', ' - ', ' - ']
+GET api/progress 200  
+Progress scores ['0%', '0%']
+GET front/courses 200  
+Course card labels False False
+GET front/course/1 200  
+Track topic visible True
+GET front/course/1/topic/1 200  
+GET dashboard 200  
+Dashboard stats ['0', ' - ', ' - ']
+GET api/progress 200  
+Progress scores ['0%', '0%']
+GET front/courses 200  
+Course card labels False False
+GET dashboard 200  
+Dashboard stats ['0', '40%', '80%']
+GET api/progress 200  
+Progress scores ['40%', '40%']
+GET front/courses 200  
+Course card labels True True
+PUT api/profile 422  The user email field must be a valid email address.
+PUT api/profile 200 success 
+GET profile 200  
+Valid photo and name persisted True True True
+PUT api/profile 200 success 
+GET profile 200  
+Missing photo saved and referenced True False
+GET api/work 200 success 
+Assigned work linked to topic and quiz True
+GET api/work?search=NoMatchesQATerm 200 success 
+Unmatched work search still returns assignment True
+GET quiz/1/start 302  
+GET quiz/3 200  
+GET api/work 200 success 
+Resume ID matches student attempt False
+GET support-ticket/add 200  
+Configured categories 0
+POST api/support-ticket 422  The category id field is required.
+POST api/support-ticket 500  Attempt to read property "id" on null
+POST api/support-ticket 200 success 
+GET ticket/2026-000001 200  
+POST api/support-ticket/message 200 success 
+GET api/support-tickets?search=enquiry 200 success 
+Own ticket appears True
+Reply persisted 1
+GET dashboard 500  Attempt to assign property "date" on null

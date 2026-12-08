@@ -1,0 +1,277 @@
+Initial ticket categories: 0
+
+=== teacher_manager ===
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Dashboard internal navigation: ['account', 'classrooms', 'dashboard', 'front/courses', 'logout', 'profile', 'setworks', 'support-tickets']
+Dashboard generic heading: True
+GET account 200   
+GET classrooms 200   
+GET front/courses 200   
+GET profile 200   
+GET setworks 200   
+GET support-tickets 200   
+GET front/courses 200   
+GET front/course/1 200   
+GET front/course/1/topic/1 200   
+GET quiz/1/view 200   
+Sample content visible (course, topic, quiz link, question): True True True True
+GET pdf?file=courses/1/topics/1/chapters/portal.pdf 200   
+Chapter linked and content type: True application/pdf
+GET classrooms 200   
+GET teacher/classroom/1 200   
+Class and fixed roster progress visible: True True
+GET classroom/add 200   
+POST api/classroom 403  User does not have the right permissions. 
+GET classroom/1/edit 200   
+PUT api/classroom 403  User does not have the right permissions. 
+DELETE api/classroom/1 403  User does not have the right permissions. 
+GET api/setworks 200 success  
+Fixture listed, total assignments and overdue count: True 1 0
+GET api/setworks?search=ImpossibleMatch991 200 success  
+Nonmatching search returned fixture: True
+GET setwork/1 200   
+GET setworks 200   
+Add Setwork link visible: True
+GET setwork/add 500  Attempt to read property "body" on null 
+GET setwork/add?course_id=1&classroom_id=1 200   
+POST api/setwork 500  SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: setwork.teacher_id 
+New homework saved: 0
+GET profile 200   
+POST api/media/upload 200 success  
+PUT api/profile 200 success  
+GET profile 200   
+Profile name persisted: True
+Uploaded profile picture persisted: True
+Billing linked in profile: False
+GET account 200   
+Change password form visible: True
+Two-factor setup form visible: False
+Two-factor navigation link present: False
+PUT api/twofa/code 200 success  
+PUT api/twofa/setup 404  The route api/twofa/setup could not be found. 
+POST api/request-password 200 success  
+PUT api/password 200 success  
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Signed in with changed password
+GET support-ticket/add 200   
+POST api/support-ticket 422  The category id field is required. 
+POST api/media/upload 200 success  
+POST api/support-ticket 200 success  
+GET api/support-tickets?search=teacher_manager 200 success  
+Own ticket in search: True
+GET ticket/2026-000001 200   
+Ticket attachment stored and linked: True
+POST api/support-ticket/message 200 success  
+Reply persisted: 1
+GET logout 302   /login
+GET dashboard 302  Unauthenticated. /login
+Dashboard after logout: 302
+
+=== cover_manager ===
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Dashboard internal navigation: ['account', 'dashboard', 'front/courses', 'logout', 'profile', 'setworks', 'support-tickets']
+Dashboard generic heading: True
+GET account 200   
+GET front/courses 200   
+GET profile 200   
+GET setworks 200   
+GET support-tickets 200   
+GET front/courses 200   
+GET front/course/1 200   
+GET front/course/1/topic/1 200   
+GET quiz/1/view 200   
+Sample content visible (course, topic, quiz link, question): True True True True
+GET pdf?file=courses/1/topics/1/chapters/portal.pdf 200   
+Chapter linked and content type: True application/pdf
+GET api/setworks 200 success  
+Fixture listed, total assignments and overdue count: True 1 0
+GET api/setworks?search=ImpossibleMatch991 200 success  
+Nonmatching search returned fixture: True
+GET setwork/1 200   
+GET setworks 200   
+Add Setwork link visible: True
+GET setwork/add 403  User does not have the right permissions. 
+GET profile 200   
+POST api/media/upload 200 success  
+PUT api/profile 200 success  
+GET profile 200   
+Profile name persisted: True
+Uploaded profile picture persisted: True
+Billing linked in profile: False
+GET account 200   
+Change password form visible: True
+Two-factor setup form visible: False
+Two-factor navigation link present: False
+PUT api/twofa/code 200 success  
+PUT api/twofa/setup 404  The route api/twofa/setup could not be found. 
+POST api/request-password 200 success  
+PUT api/password 200 success  
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Signed in with changed password
+GET support-ticket/add 200   
+POST api/media/upload 200 success  
+POST api/support-ticket 200 success  
+GET api/support-tickets?search=cover_manager 200 success  
+Own ticket in search: True
+GET ticket/2026-000002 200   
+Ticket attachment stored and linked: True
+POST api/support-ticket/message 200 success  
+Reply persisted: 1
+GET logout 302   /login
+GET dashboard 302  Unauthenticated. /login
+Dashboard after logout: 302
+
+=== cover_teacher ===
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Dashboard internal navigation: ['account', 'dashboard', 'front/courses', 'logout', 'profile', 'support-tickets']
+Dashboard generic heading: True
+GET account 200   
+GET front/courses 200   
+GET profile 200   
+GET support-tickets 200   
+GET front/courses 200   
+GET front/course/1 200   
+GET front/course/1/topic/1 200   
+GET quiz/1/view 200   
+Sample content visible (course, topic, quiz link, question): True True True True
+GET pdf?file=courses/1/topics/1/chapters/portal.pdf 200   
+Chapter linked and content type: True application/pdf
+GET profile 200   
+POST api/media/upload 200 success  
+PUT api/profile 200 success  
+GET profile 200   
+Profile name persisted: True
+Uploaded profile picture persisted: True
+Billing linked in profile: False
+GET account 200   
+Change password form visible: True
+Two-factor setup form visible: False
+Two-factor navigation link present: False
+PUT api/twofa/code 200 success  
+PUT api/twofa/setup 404  The route api/twofa/setup could not be found. 
+POST api/request-password 200 success  
+PUT api/password 403  User does not have the right permissions. 
+GET support-ticket/add 200   
+POST api/media/upload 200 success  
+POST api/support-ticket 200 success  
+GET api/support-tickets?search=cover_teacher 200 success  
+Own ticket in search: True
+GET ticket/2026-000003 200   
+Ticket attachment stored and linked: True
+POST api/support-ticket/message 200 success  
+Reply persisted: 1
+GET logout 302   /login
+GET dashboard 302  Unauthenticated. /login
+Dashboard after logout: 302
+
+=== support ===
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Dashboard internal navigation: ['account', 'dashboard', 'logout', 'profile', 'support-tickets', 'trial/course']
+Dashboard generic heading: True
+GET account 403  User does not have the right permissions. 
+GET profile 200   
+GET support-tickets 200   
+GET trial/course 200   
+GET trial/course 200   
+Trial sample linked: True
+GET front/course/1/topic/1 403  User does not have the right permissions. 
+GET profile 200   
+POST api/media/upload 200 success  
+PUT api/profile 200 success  
+GET profile 200   
+Profile name persisted: True
+Uploaded profile picture persisted: True
+Billing linked in profile: True
+GET billing 403  User does not have the right permissions. 
+GET support-ticket/add 200   
+POST api/media/upload 200 success  
+POST api/support-ticket 200 success  
+GET api/support-tickets?search=support 200 success  
+Own ticket in search: True
+GET ticket/2026-000004 200   
+Ticket attachment stored and linked: True
+POST api/support-ticket/message 200 success  
+Reply persisted: 1
+GET api/support-tickets 200 success  
+School requests in support queue: 3
+GET ticket/2026-000001 200   
+PUT api/support-ticket/update 200 success  
+PUT api/support-ticket/update 200 success  
+Agent action and persisted status/priority: resolved resolved high
+GET ticket/2026-000002 200   
+PUT api/support-ticket/update 200 success  
+PUT api/support-ticket/update 200 success  
+Agent action and persisted status/priority: closed closed high
+GET ticket/2026-000003 200   
+PUT api/support-ticket/update 200 success  
+POST api/support-ticket/message 200 success  
+Agent action and persisted status/priority: reply pending high
+GET ticket/2026-000003 200   
+Resolve/close buttons shown after agent reply: False False
+GET api/support-tickets?school_id=1&status=closed 200 success  
+School and closed filters returned the closed school ticket only: True
+GET logout 302   /login
+GET dashboard 302  Unauthenticated. /login
+Dashboard after logout: 302
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+GET ticket/2026-000001 200   
+Owner can see reopen after resolution: True
+PUT api/support-ticket/status 200 success  
+Reopened ticket state: open
+Onboarding school trial: teacher_manager
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Trial menu shown: True
+GET trial/course 200   
+Trial topic linked: True
+GET front/course/1/topic/1 200   
+Trial topic rendered: True
+Onboarding school trial: cover_manager
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Trial menu shown: True
+GET trial/course 200   
+Trial topic linked: True
+GET front/course/1/topic/1 200   
+Trial topic rendered: True
+Onboarding school trial: cover_teacher
+GET login 200   
+POST api/login 200 success  
+GET dashboard 200   
+Trial menu shown: True
+GET trial/course 200   
+Trial topic linked: True
+GET front/course/1/topic/1 200   
+Trial topic rendered: True
+Empty Thoughts dashboard: teacher_manager
+GET login 200   
+POST api/login 200 success  
+GET dashboard 500  Attempt to assign property "date" on null 
+Empty Thoughts dashboard: cover_manager
+GET login 200   
+POST api/login 200 success  
+GET dashboard 500  Attempt to assign property "date" on null 
+Empty Thoughts dashboard: cover_teacher
+GET login 200   
+POST api/login 200 success  
+GET dashboard 500  Attempt to assign property "date" on null 
+Empty Thoughts dashboard: support
+GET login 200   
+POST api/login 200 success  
+GET dashboard 500  Attempt to assign property "date" on null 
